@@ -1,0 +1,6 @@
+{
+  "name": "Kenzo Garage",
+  "description": "Premium automotive workshop offering Body Repair, Auto Detailing, AC, Dinamo, and Central Lock services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
