@@ -10,7 +10,7 @@ export default function Footer() {
   const socialLinks = [
     {
       name: 'Instagram',
-      url: 'https://www.instagram.com/garagekenzo5',
+      url: 'https://www.instagram.com/garagekenzo.id?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==',
       color: 'hover:bg-gradient-to-tr hover:from-yellow-500 hover:to-purple-600',
       svg: (
         <svg className="h-5 w-5 fill-current" viewBox="0 0 24 24">
@@ -20,7 +20,7 @@ export default function Footer() {
     },
     {
       name: 'Facebook',
-      url: 'https://www.facebook.com/profile.php?id=61591431526138',
+      url: 'https://www.facebook.com/kenzogarage68',
       color: 'hover:bg-blue-600',
       svg: (
         <svg className="h-5 w-5 fill-current" viewBox="0 0 24 24">
